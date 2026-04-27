@@ -1,0 +1,4 @@
+/scp079-boot
+*.o
+*.tar.gz
+.DS_Store
